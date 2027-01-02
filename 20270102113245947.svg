@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1675" height="800" viewBox="0 0 1675 800">
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="#fafbfd"/>
+<text transform="translate(44 60) rotate(0)" text-anchor="start" fill="#132e45" font-weight="700" font-size="32">GSM-NoOp   /   Astra 的 10 个候选神经元</text>
+<text transform="translate(1628 59) rotate(0)" text-anchor="end" fill="#495f72" font-weight="700" font-size="23">Gemma-2-9B-IT</text>
+<text transform="translate(44 108) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="20">主实验中有 11 对超过阈值。每个目标分别保留最强的升高和下降效应，图中共 6 条箭头。</text>
+<text transform="translate(1312 107) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="19">实线  激活升高</text>
+<text transform="translate(1533 107) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">虚线  激活下降</text>
+<path d="M722 213 C758 213 749 213 784 213 H939" stroke="#b8421f" stroke-dasharray="9 6" stroke-width="3" fill="none"/>
+<path d="M953 213 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(837.5 196) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">+D   -142.15</text>
+<text transform="translate(837.5 246) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  -214.79</text>
+<path d="M267 507 C303 507 294 575 329 575 H484" stroke="#007965"  stroke-width="3" fill="none"/>
+<path d="M498 575 l-15 -8 v16 Z" fill="#007965"/>
+<text transform="translate(411.5 558) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="19">−D   +35.32</text>
+<text transform="translate(411.5 608) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  +59.32</text>
+<path d="M267 473 C303 473 294 405 329 405 H484" stroke="#b8421f" stroke-dasharray="9 6" stroke-width="3" fill="none"/>
+<path d="M498 405 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(411.5 388) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">−D   -142.21</text>
+<text transform="translate(411.5 438) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  -153.26</text>
+<path d="M267 213 C303 213 294 213 329 213 H484" stroke="#b8421f" stroke-dasharray="9 6" stroke-width="3" fill="none"/>
+<path d="M498 213 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(382.5 196) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">−D   -331.17</text>
+<text transform="translate(382.5 246) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  -350.22</text>
+<path d="M1177 213 C1213 213 1204 213 1239 213 H1394" stroke="#b8421f" stroke-dasharray="9 6" stroke-width="3" fill="none"/>
+<path d="M1408 213 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(1292.5 196) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">+D   -86.73</text>
+<text transform="translate(1292.5 246) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  -85.67</text>
+<path d="M1177 405 C1213 405 1204 405 1239 405 H1394" stroke="#b8421f" stroke-dasharray="9 6" stroke-width="3" fill="none"/>
+<path d="M1408 405 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(1292.5 388) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="19">+D   -19.38</text>
+<text transform="translate(1292.5 438) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">复核  -18.41</text>
+<rect x="953" y="353" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(1065 398) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L23/10992</text>
+<text transform="translate(1065 431) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">倍数 / 每个</text>
+<rect x="953" y="161" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(1065 206) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L26/11082</text>
+<text transform="translate(1065 239) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">剩余 / 额外数量</text>
+<rect x="43" y="161" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(155 206) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L22/10913</text>
+<text transform="translate(155 239) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">缩放 / 加减</text>
+<rect x="498" y="523" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(610 568) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L26/10692</text>
+<text transform="translate(610 601) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">增加 / 减去</text>
+<rect x="498" y="353" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(610 398) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L24/5017</text>
+<text transform="translate(610 431) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">比较 / 合并</text>
+<rect x="953" y="523" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(1065 568) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L19/2728</text>
+<text transform="translate(1065 601) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">数学运算 / 方程</text>
+<text transform="translate(1209 582) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="18">未出现过阈值的候选间连接</text>
+<rect x="498" y="161" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(610 206) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L23/9310</text>
+<text transform="translate(610 239) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">添加 / 排除</text>
+<rect x="1408" y="161" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(1520 206) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L27/11657</text>
+<text transform="translate(1520 239) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">比例与乘法 / 加减</text>
+<rect x="1408" y="353" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(1520 398) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L24/3025</text>
+<text transform="translate(1520 431) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">减法 / 计算</text>
+<rect x="43" y="438" width="224" height="104" rx="13" fill="white" stroke="#b8c9d6" stroke-width="1.5"/>
+<text transform="translate(155 483) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L22/3257</text>
+<text transform="translate(155 516) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">累计 / 总和</text>
+<path d="M44 682 H1631" stroke="#ced9e2"/>
+<text transform="translate(44 726) rotate(0)" text-anchor="start" fill="#132e45" font-weight="400" font-size="18">箭头上方标注注入方向和主实验 Z 分数（6 个随机方向），下方为 64 个随机方向的复核值。升高要求 Z > 8，下降要求 Z &lt; −8。</text>
+<text transform="translate(44 765) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="18">节点标签来自 J-Lens 词表。每条箭头对应一次独立干预，可能经中间层传递，不能据此确认整条路径导致误用无关信息。</text>
+</svg>
