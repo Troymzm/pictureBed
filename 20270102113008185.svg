@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="925" viewBox="0 0 1160 925">
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="#fafbfd"/>
+<text transform="translate(44 57) rotate(0)" text-anchor="start" fill="#132e45" font-weight="700" font-size="29">Astra  ·  前向观测版 5 个候选神经元的连接</text>
+<text transform="translate(1116 56) rotate(0)" text-anchor="end" fill="#495f72" font-weight="700" font-size="21">0 / 10 条达到阈值</text>
+<text transform="translate(44 102) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="18">主实验与复核中，所有候选对的 Z 分数均在 −8 到 +8 之间。按原阈值保留 5 个独立节点。</text>
+<rect x="44" y="137" width="200" height="96" rx="13" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(144 178) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L12/2649</text>
+<text transform="translate(144 210) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">英语口语 / 片段</text>
+<rect x="262" y="137" width="200" height="96" rx="13" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(362 178) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L14/390</text>
+<text transform="translate(362 210) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">比较 / 词义分散</text>
+<rect x="480" y="137" width="200" height="96" rx="13" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(580 178) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L15/0</text>
+<text transform="translate(580 210) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">执行 / 落实</text>
+<rect x="698" y="137" width="200" height="96" rx="13" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(798 178) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L16/998</text>
+<text transform="translate(798 210) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">Wait / 等待</text>
+<rect x="916" y="137" width="200" height="96" rx="13" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(1016 178) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="23">L17/182</text>
+<text transform="translate(1016 210) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">感叹 / 应答</text>
+<text transform="translate(44 289) rotate(0)" text-anchor="start" fill="#132e45" font-weight="700" font-size="21">全部跨层候选对</text>
+<text transform="translate(688 289) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="18">主实验 · 6 个随机方向</text>
+<text transform="translate(984 289) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="18">复核 · 64 个随机方向</text>
+<rect x="44" y="311" width="1072" height="42" rx="6" fill="#e2eaf1"/>
+<text transform="translate(148 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">源神经元</text>
+<text transform="translate(364 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">目标神经元</text>
+<text transform="translate(617 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">+D</text>
+<text transform="translate(759 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">−D</text>
+<text transform="translate(913 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">+D</text>
+<text transform="translate(1055 339) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="700" font-size="17">−D</text>
+<rect x="44" y="353" width="1072" height="43" fill="white"/>
+<text transform="translate(148 381) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L12/2649</text>
+<text transform="translate(364 381) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L14/390</text>
+<text transform="translate(617 381) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.67</text>
+<text transform="translate(759 381) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.51</text>
+<text transform="translate(913 381) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.92</text>
+<text transform="translate(1055 381) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.31</text>
+<rect x="44" y="396" width="1072" height="43" fill="#f0f4f8"/>
+<text transform="translate(148 424) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L12/2649</text>
+<text transform="translate(364 424) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L15/0</text>
+<text transform="translate(617 424) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-5.17</text>
+<text transform="translate(759 424) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.24</text>
+<text transform="translate(913 424) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-4.22</text>
+<text transform="translate(1055 424) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.01</text>
+<rect x="44" y="439" width="1072" height="43" fill="white"/>
+<text transform="translate(148 467) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L12/2649</text>
+<text transform="translate(364 467) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L16/998</text>
+<text transform="translate(617 467) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.89</text>
+<text transform="translate(759 467) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.97</text>
+<text transform="translate(913 467) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-2.78</text>
+<text transform="translate(1055 467) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.52</text>
+<rect x="44" y="482" width="1072" height="43" fill="#f0f4f8"/>
+<text transform="translate(148 510) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L12/2649</text>
+<text transform="translate(364 510) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L17/182</text>
+<text transform="translate(617 510) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.16</text>
+<text transform="translate(759 510) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-2.10</text>
+<text transform="translate(913 510) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.19</text>
+<text transform="translate(1055 510) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-2.49</text>
+<rect x="44" y="525" width="1072" height="43" fill="white"/>
+<text transform="translate(148 553) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L14/390</text>
+<text transform="translate(364 553) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L15/0</text>
+<text transform="translate(617 553) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+2.46</text>
+<text transform="translate(759 553) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.47</text>
+<text transform="translate(913 553) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+2.25</text>
+<text transform="translate(1055 553) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.06</text>
+<rect x="44" y="568" width="1072" height="43" fill="#f0f4f8"/>
+<text transform="translate(148 596) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L14/390</text>
+<text transform="translate(364 596) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L16/998</text>
+<text transform="translate(617 596) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.74</text>
+<text transform="translate(759 596) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+2.10</text>
+<text transform="translate(913 596) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.96</text>
+<text transform="translate(1055 596) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.85</text>
+<rect x="44" y="611" width="1072" height="43" fill="white"/>
+<text transform="translate(148 639) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L14/390</text>
+<text transform="translate(364 639) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L17/182</text>
+<text transform="translate(617 639) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.33</text>
+<text transform="translate(759 639) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.29</text>
+<text transform="translate(913 639) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.46</text>
+<text transform="translate(1055 639) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.36</text>
+<rect x="44" y="654" width="1072" height="43" fill="#f0f4f8"/>
+<text transform="translate(148 682) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L15/0</text>
+<text transform="translate(364 682) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L16/998</text>
+<text transform="translate(617 682) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.65</text>
+<text transform="translate(759 682) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.02</text>
+<text transform="translate(913 682) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.02</text>
+<text transform="translate(1055 682) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-1.01</text>
+<rect x="44" y="697" width="1072" height="43" fill="white"/>
+<text transform="translate(148 725) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L15/0</text>
+<text transform="translate(364 725) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L17/182</text>
+<text transform="translate(617 725) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.14</text>
+<text transform="translate(759 725) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.02</text>
+<text transform="translate(913 725) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-0.38</text>
+<text transform="translate(1055 725) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+0.40</text>
+<rect x="44" y="740" width="1072" height="43" fill="#f0f4f8"/>
+<text transform="translate(148 768) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L16/998</text>
+<text transform="translate(364 768) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="400" font-size="17">L17/182</text>
+<text transform="translate(617 768) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-5.08</text>
+<text transform="translate(759 768) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+1.88</text>
+<text transform="translate(913 768) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="400" font-size="17">-4.99</text>
+<text transform="translate(1055 768) rotate(0)" text-anchor="middle" fill="#007965" font-weight="400" font-size="17">+2.03</text>
+<path d="M504 311 V783 M836 311 V783" stroke="#ced9e2" fill="none"/>
+<text transform="translate(44 834) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="17">+D 和 −D 表示源神经元输出列的两种注入方向。绿色为正 Z，橙色为负 Z。节点标签来自 J-Lens 词表。</text>
+<text transform="translate(44 875) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="17">主实验筛选激活升高且 Z > 8 的连接，补充筛选激活下降且 Z &lt; −8 的连接。未达到阈值仍可能存在较弱影响。</text>
+</svg>
