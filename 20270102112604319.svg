@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="690" viewBox="0 0 1130 690">
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="#fafbfd"/>
+<text transform="translate(38 52) rotate(0)" text-anchor="start" fill="#132e45" font-weight="700" font-size="29">Astra 候选神经元之间的干预效应</text>
+<text transform="translate(38 91) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="18">以 6 个随机方向筛选，标签依次给出 6 和 64 个方向下的 Z 分数。</text>
+<text transform="translate(831 52) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="17">实线  激活升高</text>
+<text transform="translate(1008 52) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="17">虚线  激活下降</text>
+<path d="M260 354 H447" stroke="#b8421f" stroke-dasharray="8 5" fill="none" stroke-width="3"/>
+<path d="M457 354 l-12 -7 v14 Z" fill="#b8421f"/>
+<text transform="translate(358.5 340) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="16">-143.01 / -91.52</text>
+<path d="M673 182 H682 Q719 182 719 219 V317 Q719 354 756 354 H860" stroke="#b8421f" stroke-dasharray="8 5" fill="none" stroke-width="3"/>
+<path d="M870 354 l-12 -7 v14 Z" fill="#b8421f"/>
+<text transform="translate(792.5 340) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="16">-26.52 / -23.67</text>
+<path d="M260 182 H447" stroke="#007965"  fill="none" stroke-width="3"/>
+<path d="M457 182 l-12 -7 v14 Z" fill="#007965"/>
+<text transform="translate(358.5 168) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="16">+54.75 / +33.08</text>
+<path d="M673 182 H860" stroke="#007965"  fill="none" stroke-width="3"/>
+<path d="M870 182 l-12 -7 v14 Z" fill="#007965"/>
+<text transform="translate(771.5 168) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="16">+10.22 / +14.48</text>
+<rect x="44" y="311" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(152 349) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L14/1443</text>
+<text transform="translate(152 377) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">疑问标点</text>
+<rect x="457" y="311" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(565 349) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L16/998</text>
+<text transform="translate(565 377) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">Wait / 等待</text>
+<rect x="870" y="311" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(978 349) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L14/2846</text>
+<text transform="translate(978 377) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">第一人称</text>
+<rect x="457" y="139" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(565 177) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L13/3345</text>
+<text transform="translate(565 205) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">错误 / 误解</text>
+<rect x="597" y="477" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(705 515) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L13/3464</text>
+<text transform="translate(705 543) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">疑问形式</text>
+<rect x="870" y="139" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(978 177) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L15/3045</text>
+<text transform="translate(978 205) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">检查 / 核对</text>
+<rect x="317" y="477" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(425 515) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L11/3239</text>
+<text transform="translate(425 543) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">词义分散</text>
+<rect x="870" y="477" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(978 515) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L13/2176</text>
+<text transform="translate(978 543) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">转折</text>
+<rect x="44" y="139" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(152 177) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L12/2369</text>
+<text transform="translate(152 205) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">追问原因</text>
+<rect x="44" y="477" width="216" height="86" rx="12" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(152 515) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="22">L10/661</text>
+<text transform="translate(152 543) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">括号与问号</text>
+<text transform="translate(45 453) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="17">其余 4 个神经元在主实验中未出现超过阈值的连接</text>
+<text transform="translate(45 618) rotate(0)" text-anchor="start" fill="#132e45" font-weight="400" font-size="17">所有箭头均来自负向注入。实线按 Z > 8 筛选，虚线是补充分析，按 Z &lt; −8 筛选。</text>
+<text transform="translate(45 651) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="17">节点词义取自 J-Lens。每条箭头均来自单独干预，不能据此断定信号沿整条路径传递。</text>
+</svg>
