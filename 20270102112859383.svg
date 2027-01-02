@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="690" viewBox="0 0 1110 690">
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}</style>
+<rect width="100%" height="100%" fill="#fafbfd"/>
+<text transform="translate(44 58) rotate(0)" text-anchor="start" fill="#132e45" font-weight="700" font-size="30">Astra  ·  5 个候选神经元的连接</text>
+<text transform="translate(44 101) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="18">按主实验筛选，每个目标分别保留最强的升高和下降效应。箭头标注注入方向及两次 Z 分数。</text>
+<text transform="translate(837 56) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="17">实线  激活升高</text>
+<text transform="translate(995 56) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="17">虚线  激活下降</text>
+<rect x="59" y="226.5" width="250" height="92" rx="14" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(184 266.5) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="24">L13/3345</text>
+<text transform="translate(184 297.5) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">错误 / 误解</text>
+<rect x="801" y="154" width="250" height="92" rx="14" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(926 194) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="24">L14/2846</text>
+<text transform="translate(926 225) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">第一人称与所属</text>
+<path d="M309 256.5 C385 256.5 356 200 427 200 H786" stroke="#b8421f" stroke-dasharray="9 5" stroke-width="3" fill="none"/>
+<path d="M800 200 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(605 182) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="20">−D 注入   ·   Z = -26.52</text>
+<text transform="translate(605 234) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">64 方向复核   -23.67</text>
+<rect x="801" y="299" width="250" height="92" rx="14" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(926 339) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="24">L15/3045</text>
+<text transform="translate(926 370) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">检查 / 核对</text>
+<path d="M309 288.5 C385 288.5 356 345 427 345 H786" stroke="#007965"  stroke-width="3" fill="none"/>
+<path d="M800 345 l-15 -8 v16 Z" fill="#007965"/>
+<text transform="translate(605 327) rotate(0)" text-anchor="middle" fill="#007965" font-weight="700" font-size="20">−D 注入   ·   Z = +10.22</text>
+<text transform="translate(605 379) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">64 方向复核   +14.48</text>
+<rect x="59" y="444.0" width="250" height="92" rx="14" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(184 484.0) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="24">L14/1443</text>
+<text transform="translate(184 515.0) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">疑问标点</text>
+<rect x="801" y="444" width="250" height="92" rx="14" fill="white" stroke="#b8c9d6"/>
+<text transform="translate(926 484) rotate(0)" text-anchor="middle" fill="#132e45" font-weight="700" font-size="24">L16/998</text>
+<text transform="translate(926 515) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="18">Wait / 等待</text>
+<path d="M309 490.0 C385 490.0 356 490 427 490 H786" stroke="#b8421f" stroke-dasharray="9 5" stroke-width="3" fill="none"/>
+<path d="M800 490 l-15 -8 v16 Z" fill="#b8421f"/>
+<text transform="translate(605 472) rotate(0)" text-anchor="middle" fill="#b8421f" font-weight="700" font-size="20">−D 注入   ·   Z = -143.01</text>
+<text transform="translate(605 524) rotate(0)" text-anchor="middle" fill="#495f72" font-weight="400" font-size="17">64 方向复核   -91.52</text>
+<text transform="translate(46 601) rotate(0)" text-anchor="start" fill="#132e45" font-weight="400" font-size="17">主实验使用 6 个随机方向。实线对应 Z > 8，虚线为补充分析，对应 Z &lt; −8。</text>
+<text transform="translate(46 638) rotate(0)" text-anchor="start" fill="#495f72" font-weight="400" font-size="17">节点词义取自 J-Lens。箭头表示注入源神经元输出方向后测得的下游影响，可能经过中间层。</text>
+</svg>
